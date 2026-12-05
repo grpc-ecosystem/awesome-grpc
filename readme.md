@@ -502,6 +502,7 @@ Tim Burks
 - [protolint](https://github.com/yoheimuta/protolint) - A pluggable linter and fixer to enforce Protocol Buffer style and conventions.
 - [Mouse Melon](https://mousemelon.dev) - A user-friendly Protocol Buffers data editor.
 - [Protovalidate](https://github.com/bufbuild/protovalidate) - Protovalidate provides standard annotations to validate common rules on messages and fields, as well as the ability to use CEL to write custom rules.
+- [bytepeel](https://github.com/Pinta365/bytepeel) - Decode protobuf without a schema (and the hex, base64, gzip, CBOR, MessagePack or DER around it) into JSON with byte ranges, ranked guesses for ambiguous fields and 64-bit-safe integers; edit a field and re-encode every layer. CLI, MCP server and npm/WASM library.
 
 ### Similar
 
